@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – AZVio Player</title>
+<meta name="description" content="Privacy Policy for the AZVio Player app for Android TV and Google TV.">
+<style>
+  :root {
+    --bg: #0d1220; --panel: #151c2f; --text: #e6ebf5; --muted: #9aa6c2;
+    --accent: #5b8cff; --line: #263050;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f6f7fb; --panel: #ffffff; --text: #1a2133; --muted: #5a6582; --accent: #2f5fe0; --line: #e1e5ef; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+  .brand { font-weight: 700; font-size: 1.05rem; letter-spacing: .02em; }
+  .brand span { color: var(--accent); }
+  .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .lang button {
+    background: transparent; color: var(--muted); border: 0; padding: 6px 14px;
+    font: inherit; font-size: .9rem; cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  article { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 32px 32px 16px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; }
+  .date { color: var(--muted); margin: 0 0 24px; font-size: .95rem; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  code { font-size: .9em; background: rgba(127,140,180,.15); padding: 1px 5px; border-radius: 4px; }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 28px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 560px) { article { padding: 22px 18px 8px; } h1 { font-size: 1.5rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">AZVio <span>Player</span></div>
+    <div class="lang" role="group" aria-label="Language / Gjuha">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="sq" aria-pressed="false">Shqip</button>
+    </div>
+  </header>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <article id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: December 8, 2026</p>
+
+    <p>This Privacy Policy explains what information the <strong>AZVio Player</strong> app (“the app”, “we”, “us”) for Android TV, Google TV and Android devices handles, why, and what choices you have. The app is a media player: it does not include any TV channels, movies or series of its own. You use it with a playlist from your own IPTV service provider.</p>
+
+    <h2>1. Summary</h2>
+    <ul>
+      <li>We do not ask for your name, email, phone number or location, and you do not create an account in the app.</li>
+      <li>The app has no advertising, no analytics and no third-party tracking SDKs.</li>
+      <li>We do not sell your information or share it for advertising.</li>
+      <li>To activate the app, it sends a device ID and basic technical information to our activation server.</li>
+    </ul>
+
+    <h2>2. Information sent to our activation server</h2>
+    <p>The app connects to our activation server (<code>api.azvio.app</code>) over an encrypted HTTPS connection to check whether your device is activated and to deliver the playlists linked to it. With these requests the app sends:</p>
+    <ul>
+      <li><strong>Device ID</strong>: an identifier shown in the app in the format <code>AA:BB:CC:DD:EE:FF</code>. It is created from a one-way hash of the Android device identifier, so the original identifier is never sent. It is not your network card’s MAC address.</li>
+      <li><strong>Device secret</strong>: a random value created by the app the first time it runs. It proves that requests come from your device and stops anyone who only knows your device ID from getting your playlists.</li>
+      <li><strong>Technical device information</strong>: device type (Android TV or Android), device manufacturer and model, Android version, app version and the device’s language setting.</li>
+      <li><strong>Activation codes</strong> that you type in the app to activate it.</li>
+      <li><strong>IP address</strong>: like every internet service, our server receives the IP address of the connection when the app contacts it.</li>
+    </ul>
+    <p>We use this information only to activate the app, link playlists to your device, show the activation status, prevent abuse of activation codes, and keep the service secure and working.</p>
+
+    <h2>3. Playlist login details</h2>
+    <p>The playlists linked to your device include the server address, username and password of your IPTV service provider. The app stores these on your device in encrypted storage (protected by the Android Keystore) and uses them only to connect to that provider.</p>
+
+    <h2>4. Your IPTV service provider</h2>
+    <p>When you watch content, the app connects directly to the servers of the IPTV provider whose playlist you use. That provider is a separate third party. It receives your IP address and your login details as part of normal streaming, and it handles them under its own privacy policy. We do not control these providers and are not responsible for their practices. Some providers use unencrypted (HTTP) connections; the app supports them so that those playlists work.</p>
+    <p>The built-in <strong>Demo</strong> list plays public sample videos from third-party test servers, which may also log your IP address.</p>
+
+    <h2>5. Information stored only on your device</h2>
+    <p>These settings stay on your device and are not sent to us:</p>
+    <ul>
+      <li>favorites, watch progress and a cache of playlist content, so the app opens faster;</li>
+      <li>player settings, such as audio, subtitle and aspect-ratio choices;</li>
+      <li>the parental-lock PIN, stored only as a salted one-way hash, plus your locked categories.</li>
+    </ul>
+
+    <h2>6. Sharing</h2>
+    <p>We do not sell, rent or trade your information. We share it only with:</p>
+    <ul>
+      <li>the hosting provider that runs our activation server, which processes data on our behalf;</li>
+      <li>authorities, if the law requires it.</li>
+    </ul>
+
+    <h2>7. Data retention</h2>
+    <p>We keep the device record (device ID, device secret, technical information and linked playlists) while the device is activated or has playlists linked to it. When you ask us to delete it, or when it is no longer needed, we delete it, unless the law requires us to keep it longer.</p>
+
+    <h2>8. Your choices and rights</h2>
+    <ul>
+      <li><strong>Delete local data:</strong> clear the app’s storage in Android Settings, or uninstall the app. This removes everything stored on the device.</li>
+      <li><strong>Delete server data:</strong> email us at the address below and include the device ID shown in the app. We will delete the record for that device.</li>
+      <li>Depending on where you live (for example, in the EU/EEA under the GDPR), you may also have the right to access, correct or restrict the use of your information, and to complain to your local data protection authority.</li>
+    </ul>
+
+    <h2>9. Security</h2>
+    <p>Communication with our activation server is encrypted (HTTPS). Playlist login details and the device secret are stored on the device with encryption backed by the Android Keystore. No method of transmission or storage is completely secure, but we work to protect your information.</p>
+
+    <h2>10. Children</h2>
+    <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children. The app has a parental-lock feature that lets you hide categories behind a PIN.</p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>If we change this Privacy Policy, we will publish the new version on this page and update the effective date above.</p>
+
+    <h2>12. Contact</h2>
+    <p>For questions about this Privacy Policy, or to request deletion of your data, contact us at <a href="mailto:meca.ralf@gmail.com">meca.ralf@gmail.com</a>.</p>
+  </article>
+
+  <!-- ===================== SHQIP ===================== -->
+  <article id="sq" lang="sq" hidden>
+    <h1>Politika e Privatësisë</h1>
+    <p class="date">Data e hyrjes në fuqi: 8 dhjetor 2026</p>
+
+    <p>Kjo Politikë Privatësie shpjegon cilat të dhëna përdor aplikacioni <strong>AZVio Player</strong> (“aplikacioni”, “ne”) për Android TV, Google TV dhe pajisje Android, pse i përdor dhe çfarë zgjedhjesh keni. Aplikacioni është një luajtës mediash: nuk përmban kanale televizive, filma apo seriale të vetat. E përdorni me një listë (playlist) nga ofruesi juaj i shërbimit IPTV.</p>
+
+    <h2>1. Përmbledhje</h2>
+    <ul>
+      <li>Nuk ju kërkojmë emrin, email-in, numrin e telefonit apo vendndodhjen, dhe nuk krijoni llogari në aplikacion.</li>
+      <li>Aplikacioni nuk ka reklama, analitikë apo SDK gjurmimi të palëve të treta.</li>
+      <li>Nuk i shesim të dhënat tuaja dhe nuk i ndajmë për reklama.</li>
+      <li>Për aktivizim, aplikacioni dërgon një ID pajisjeje dhe të dhëna bazë teknike te serveri ynë i aktivizimit.</li>
+    </ul>
+
+    <h2>2. Të dhënat që dërgohen te serveri ynë i aktivizimit</h2>
+    <p>Aplikacioni lidhet me serverin tonë të aktivizimit (<code>api.azvio.app</code>) përmes një lidhjeje të enkriptuar HTTPS, për të kontrolluar nëse pajisja juaj është e aktivizuar dhe për të marrë listat e lidhura me të. Me këto kërkesa aplikacioni dërgon:</p>
+    <ul>
+      <li><strong>ID e pajisjes</strong>: një identifikues që shfaqet në aplikacion në formatin <code>AA:BB:CC:DD:EE:FF</code>. Krijohet nga një hash njëdrejtimësh i identifikuesit Android të pajisjes, kështu që identifikuesi origjinal nuk dërgohet kurrë. Nuk është adresa MAC e kartës suaj të rrjetit.</li>
+      <li><strong>Sekreti i pajisjes</strong>: një vlerë e rastësishme që aplikacioni krijon herën e parë që hapet. Ai vërteton se kërkesat vijnë nga pajisja juaj dhe pengon këdo që njeh vetëm ID-në tuaj të marrë listat tuaja.</li>
+      <li><strong>Të dhëna teknike të pajisjes</strong>: lloji i pajisjes (Android TV ose Android), prodhuesi dhe modeli, versioni i Android-it, versioni i aplikacionit dhe gjuha e pajisjes.</li>
+      <li><strong>Kodet e aktivizimit</strong> që shkruani në aplikacion për ta aktivizuar.</li>
+      <li><strong>Adresa IP</strong>: si çdo shërbim interneti, serveri ynë merr adresën IP të lidhjes kur aplikacioni e kontakton.</li>
+    </ul>
+    <p>Këto të dhëna i përdorim vetëm për të aktivizuar aplikacionin, për të lidhur listat me pajisjen tuaj, për të shfaqur gjendjen e aktivizimit, për të parandaluar abuzimin me kodet e aktivizimit dhe për ta mbajtur shërbimin të sigurt dhe funksional.</p>
+
+    <h2>3. Të dhënat e hyrjes së listave</h2>
+    <p>Listat e lidhura me pajisjen tuaj përmbajnë adresën e serverit, emrin e përdoruesit dhe fjalëkalimin e ofruesit tuaj IPTV. Aplikacioni i ruan në pajisje në hapësirë të enkriptuar (të mbrojtur nga Android Keystore) dhe i përdor vetëm për t’u lidhur me atë ofrues.</p>
+
+    <h2>4. Ofruesi juaj i shërbimit IPTV</h2>
+    <p>Kur shikoni përmbajtje, aplikacioni lidhet drejtpërdrejt me serverët e ofruesit IPTV, listën e të cilit përdorni. Ai ofrues është palë e tretë e veçantë. Ai merr adresën tuaj IP dhe të dhënat e hyrjes si pjesë e transmetimit të zakonshëm dhe i trajton sipas politikës së vet të privatësisë. Ne nuk i kontrollojmë këta ofrues dhe nuk jemi përgjegjës për praktikat e tyre. Disa ofrues përdorin lidhje të paenkriptuara (HTTP); aplikacioni i mbështet që këto lista të funksionojnë.</p>
+    <p>Lista e integruar <strong>Demo</strong> luan video shembull publike nga serverë testimi të palëve të treta, të cilët mund të regjistrojnë gjithashtu adresën tuaj IP.</p>
+
+    <h2>5. Të dhëna që ruhen vetëm në pajisjen tuaj</h2>
+    <p>Këto cilësime mbeten në pajisjen tuaj dhe nuk na dërgohen neve:</p>
+    <ul>
+      <li>të preferuarat, progresi i shikimit dhe një kopje e përmbajtjes së listave, që aplikacioni të hapet më shpejt;</li>
+      <li>cilësimet e luajtësit, si zgjedhjet e audios, titrave dhe raportit të pamjes;</li>
+      <li>PIN-i i kyçit prindëror, i ruajtur vetëm si hash njëdrejtimësh me kripë, si dhe kategoritë e kyçura.</li>
+    </ul>
+
+    <h2>6. Ndarja e të dhënave</h2>
+    <p>Nuk i shesim, nuk i japim me qira dhe nuk i shkëmbejmë të dhënat tuaja. I ndajmë vetëm me:</p>
+    <ul>
+      <li>ofruesin e hostimit ku punon serveri ynë i aktivizimit, i cili i përpunon të dhënat në emrin tonë;</li>
+      <li>autoritetet, nëse e kërkon ligji.</li>
+    </ul>
+
+    <h2>7. Ruajtja e të dhënave</h2>
+    <p>Regjistrin e pajisjes (ID-në, sekretin, të dhënat teknike dhe listat e lidhura) e mbajmë për aq kohë sa pajisja është e aktivizuar ose ka lista të lidhura me të. Kur na kërkoni ta fshijmë, ose kur nuk nevojitet më, e fshijmë, përveç rasteve kur ligji kërkon ta mbajmë më gjatë.</p>
+
+    <h2>8. Zgjedhjet dhe të drejtat tuaja</h2>
+    <ul>
+      <li><strong>Fshirja e të dhënave lokale:</strong> pastroni hapësirën e aplikacionit te Cilësimet e Android-it, ose çinstaloni aplikacionin. Kjo fshin gjithçka që ruhet në pajisje.</li>
+      <li><strong>Fshirja e të dhënave në server:</strong> na shkruani në adresën më poshtë dhe përfshini ID-në e pajisjes që shfaqet në aplikacion. Do ta fshijmë regjistrin e asaj pajisjeje.</li>
+      <li>Në varësi të vendit ku jetoni (për shembull në BE/ZEE sipas GDPR), mund të keni gjithashtu të drejtën të aksesoni, korrigjoni ose kufizoni përdorimin e të dhënave tuaja, si dhe të ankoheni te autoriteti vendor për mbrojtjen e të dhënave.</li>
+    </ul>
+
+    <h2>9. Siguria</h2>
+    <p>Komunikimi me serverin tonë të aktivizimit është i enkriptuar (HTTPS). Të dhënat e hyrjes së listave dhe sekreti i pajisjes ruhen në pajisje me enkriptim të mbështetur nga Android Keystore. Asnjë metodë transmetimi apo ruajtjeje nuk është plotësisht e sigurt, por ne punojmë për t’i mbrojtur të dhënat tuaja.</p>
+
+    <h2>10. Fëmijët</h2>
+    <p>Aplikacioni nuk u drejtohet fëmijëve nën 13 vjeç dhe nuk mbledhim me dijeni të dhëna personale nga fëmijët. Aplikacioni ka një kyç prindëror që ju lejon të fshihni kategori pas një PIN-i.</p>
+
+    <h2>11. Ndryshimet në këtë politikë</h2>
+    <p>Nëse e ndryshojmë këtë Politikë Privatësie, do ta publikojmë versionin e ri në këtë faqe dhe do të përditësojmë datën e hyrjes në fuqi më sipër.</p>
+
+    <h2>12. Kontakti</h2>
+    <p>Për pyetje rreth kësaj Politike Privatësie, ose për të kërkuar fshirjen e të dhënave tuaja, na kontaktoni në <a href="mailto:meca.ralf@gmail.com">meca.ralf@gmail.com</a>.</p>
+  </article>
+
+  <footer>© 2026 AZVio Player</footer>
+</div>
+
+<noscript><style>#sq { display: block !important; margin-top: 24px; } .lang { display: none; }</style></noscript>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.lang button');
+    function show(lang) {
+      document.getElementById('en').hidden = lang !== 'en';
+      document.getElementById('sq').hidden = lang !== 'sq';
+      document.documentElement.lang = lang;
+      document.title = lang === 'sq' ? 'Politika e Privatësisë – AZVio Player' : 'Privacy Policy – AZVio Player';
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        history.replaceState(null, '', '#' + b.dataset.lang);
+      });
+    });
+    var hash = location.hash.slice(1);
+    var nav = (navigator.language || '').toLowerCase();
+    show(hash === 'sq' || hash === 'en' ? hash : (nav.indexOf('sq') === 0 ? 'sq' : 'en'));
+  })();
+</script>
+</body>
+</html>
